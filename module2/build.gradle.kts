@@ -3,7 +3,7 @@ plugins {
     id("org.jetbrains.kotlin.plugin.allopen") version "2.4.21"
     id("com.google.devtools.ksp") version "2.3.14"
     id("io.micronaut.library") version "5.0.2"
-    id("io.micronaut.aot") version "5.0.2"
+    id("io.micronaut.aot") version "5.1.0"
     id("java-test-fixtures")
 }
 
